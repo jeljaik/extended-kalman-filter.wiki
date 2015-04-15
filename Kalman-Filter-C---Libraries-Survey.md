@@ -1,0 +1,1 @@
+A survey of current Kalman Filter C++ libraries will be collected in this wiki page. 
